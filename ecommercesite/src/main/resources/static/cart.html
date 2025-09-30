@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="css/cart.css">
+    
+</head>
+<body>
+
+
+<nav>
+    <div>
+        <a href="product.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="order.html">Orders</a>
+    </div>
+    <div>
+        <span id="usernameDisplay"></span>
+        <a href="#" id="logoutBtn">Logout</a>
+    </div>
+</nav>
+
+<!-- Cart Content -->
+<div class="cart-container">
+    <h2>Your Cart</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Image</th>
+                <th>Price ($)</th>
+                <th>Quantity</th>
+                <th>Total ($)</th>
+            </tr>
+        </thead>
+        <tbody id="cartTableBody">
+            <!-- Items will be loaded here -->
+        </tbody>
+    </table>    
+</div>
+<script type="text/javascript" src="js/cart.js"></script>
+</body>
+</html>

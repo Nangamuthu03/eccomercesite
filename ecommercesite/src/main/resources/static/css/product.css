@@ -1,0 +1,119 @@
+ body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    nav {
+    
+      background-color: #333;
+      color: white;
+      padding: 1px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-left a {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 16px;
+    }
+
+    .nav-left a:hover {
+      text-decoration: underline;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-right span {
+      margin-right: 15px;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .nav-right button {
+      background-color: #ff4c4c;
+      border: none;
+      color: white;
+      padding: 6px 12px;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 4px;
+    }
+
+    .nav-right button:hover {
+      background-color: #e63b3b;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    #products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: 20px auto;
+      max-width: auto;
+    }
+
+    .product-card {
+      background-color: white;
+      border: 1px solid #ddd;
+      border-radius: 8px; 
+      padding: 20px;
+      margin: 15px;
+      width: 270px;
+      min-height: 620px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s ease;
+    }
+
+     .product-card img {
+  width: 100%;
+  height: auto; /* Fixed height for uniform look */
+  object-fit: cover;/* Maintain aspect ratio, crop if needed */
+  border-radius: 6px; /* Optional: match card rounding */
+}
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+
+    .product-card h3 {
+      margin: 0 0 10px;
+    }
+
+    .product-card p {
+      font-size: 16px;
+      margin-bottom: 10px;
+    }  
+
+    .product-card button {
+      background-color: #28a745;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    
+    .details{
+    background-color: yellow;
+    }
+
+    .product-card button:hover {
+      background-color: #218838;
+    }

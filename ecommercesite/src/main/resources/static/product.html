@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Products</title>
+  <link rel="stylesheet" href="css/product.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-left">
+      <a href="product.html">Home</a>
+      <a href="cart.html">Cart</a>
+      <a href="order.html">Orders</a>
+    </div>
+    <div class="nav-right">
+    <div style="text-align:center; margin:20px;">
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Search products..." 
+    style="padding:8px; width:250px; border:1px solid #ccc; border-radius:4px;">
+  <button onclick="searchProducts()" style="padding:8px 12px; margin-left:5px; background:#007bff; color:white; border:none; border-radius:4px; cursor:pointer;">
+    Search
+  </button>
+</div>
+    
+      <span id="username"></span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <h2>Product List</h2>
+  <div id="products"></div>
+  
+<script type="text/javascript" src="js/product.js"></script>
+
+</body>
+</html>
